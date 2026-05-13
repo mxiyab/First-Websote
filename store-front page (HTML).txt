@@ -1,0 +1,71 @@
+<DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>HTML 5 Boilerplate</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <script src="index.js"></script>
+  </body>
+</html>
+<nav> 
+  <div class="navigation-head">
+    <div id="store-name">
+      <p1 href="#"> Pure Matcha Mix </p1>
+    </div>
+    
+    <div class="container">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+      <a href="#">Locations</a>
+    </div>   
+  </nav>
+
+<body>
+ <h1>Feel the power of calm focus with matcha — a super‑green powder that unleashes the full antioxidant strength of the leaf, delivers caffeine plus L‑theanine for clean, sustained energy, and supports glowing skin, metabolism, and overall health. It’s the kind of energy boost that doesn’t crash — just clarity, vitality, and inner radiance in every cup. </h1>
+  
+  <div class="products">
+  <div class="product-item">
+    <h2>Banana Cream <br> Matcha <br>$12</h2>
+    <div class="product-image">
+      <img alt="Banana Creame Matcha" src="https://www.mochimommy.com/wp-content/uploads/2023/08/DSC06073-1170x1755.jpg">
+    </div>
+    <p>Add to cart</p>
+  </div>
+  <div class="product-item">
+    <h2>Strawberry Cream <br> Matcha <br>$12</h2>
+    <div class="product-image">
+      <img alt="Strawberry Cream Matcha" src="https://www.acozykitchen.com/wp-content/uploads/2025/03/StrawberryMatcha.jpg">
+    </div>
+    <p>Add to cart</p>
+  </div>
+  <div class="product-item">
+    <h2>Biscoff Matcha <Br> Latte <br>$12</h2>
+    <div class="product-image">
+      <img alt="Biscoff Matcha Latte" src="https://cdn.shopify.com/s/files/1/1456/8506/files/matchaonomu_-_biscoff_crunch_cream_matcha_latte_2_600x600.jpg?v=1748712397">
+    </div>
+    <p>Add to cart</p>
+  </div>
+  <div class="product-item">
+    <h2>Coconut Cloud <Br> Matcha <br>$12</h2>
+    <div class="product-image">
+      <img alt="Coconut Cloud Matcha" src="https://images.squarespace-cdn.com/content/v1/610b3e8f0014c85dd62b7666/8b623d57-d56b-4a19-9206-086ded46d363/IMG_4684.jpg?format=2500w">
+    </div>
+    <p>Add to cart</p>
+  </div>
+  <div class="product-item">
+    <h2> Ube Cream <Br>Matcha<br>$12</h2>
+    <div class="product-image">
+      <img alt="Ube Cream Matcha" src="https://cdn.shopify.com/s/files/1/0940/0333/1404/files/ube_matcha_latte_bio_recette.png?v=1750160327">
+    </div>
+    <p>Add to cart</p>
+  </div>
+</div>
+  
+  </body>
+ 
